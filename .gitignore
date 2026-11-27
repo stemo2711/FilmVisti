@@ -1,0 +1,13 @@
+# ignora tutto...
+*
+
+# ...tranne le cartelle (serve a Git per entrarci)
+!*/
+
+# ...e tranne questi file
+!.gitignore
+!api_data.csv
+!*.html
+
+# cartella di build (aggiungi o cambia il nome quando esiste)
+!build/**
