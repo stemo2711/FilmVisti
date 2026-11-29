@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0e13">
+<title>Film visti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0e13;--pan:#151922;--li:rgba(255,255,255,.08);--tx:#eef0f6;--mu:#98a1b8;--or:#ff8000;--ve:#00e054;--az:#40bcf4;--ti:'Bebas Neue',Impact,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tx);font:16px/1.4 Outfit,system-ui,sans-serif;min-height:100vh;
+  background:radial-gradient(900px 420px at 50% -120px,#232b40,transparent),var(--bg)}
+button,select,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--ti);font-weight:400;letter-spacing:.04em;margin:0}
+.hero{text-align:center;padding:calc(env(safe-area-inset-top,0px) + 28px) 16px 8px}
+.dots i{display:inline-block;width:14px;height:14px;border-radius:50%;margin:0 3px}
+.dots i:nth-child(1){background:var(--or)}.dots i:nth-child(2){background:var(--ve)}.dots i:nth-child(3){background:var(--az)}
+.hero h1{font-size:clamp(56px,16vw,104px);line-height:.95;margin-top:8px}
+.hero p{color:var(--mu);margin:4px 0 0}
+.kpi{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px auto 0;max-width:720px}
+.kpi div{background:var(--pan);border:1px solid var(--li);border-radius:12px;padding:6px 14px;min-width:92px}
+.kpi b{display:block;font:30px/1 var(--ti);letter-spacing:.03em;color:var(--ve)}
+.kpi span{font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.barra{position:sticky;top:0;z-index:5;padding:10px 12px;background:linear-gradient(var(--bg) 80%,transparent)}
+.barra>div{max-width:900px;margin:auto}
+#q{width:100%;padding:13px 16px;font-size:18px;border-radius:14px;border:2px solid var(--li);background:var(--pan);outline:0}
+#q:focus{border-color:var(--or)}
+.fl{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:8px}
+@media(min-width:640px){.fl{grid-template-columns:repeat(4,1fr)}}
+.fl select{padding:9px;border-radius:10px;border:1px solid var(--li);background:var(--pan)}
+.fl select.on{border-color:var(--or);color:var(--or)}
+main{max-width:900px;margin:auto;padding:4px 12px 40px}
+.gr{display:grid;gap:12px}
+@media(min-width:760px){.gr{grid-template-columns:1fr 1fr}}
+.card{background:var(--pan);border:1px solid var(--li);border-radius:16px;padding:14px}
+.card h2,.sez h2{font-size:25px;color:var(--or)}
+.card h2{margin-bottom:8px}
+.sez{display:flex;justify-content:space-between;align-items:baseline;margin:22px 4px 8px}
+.sez small{color:var(--mu);font-size:14px}
+.br{display:grid;grid-template-columns:minmax(70px,36%) 1fr auto;gap:8px;align-items:center;padding:3px 0;font-size:15px}
+.br span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lk{cursor:pointer}.lk:hover{color:var(--or)}
+.tr{height:9px;border-radius:5px;background:rgba(255,255,255,.07)}
+.tr i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--az),var(--ve))}
+.br b{font-weight:500;color:var(--mu);font-size:13px;white-space:nowrap}
+.film{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--pan);
+  border:1px solid var(--li);border-radius:14px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.film:hover{border-color:var(--or)}
+.vt{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:23px var(--ti);border:2px solid var(--c);color:var(--c)}
+.film h3{font:600 18px/1.2 Outfit;letter-spacing:0}
+.film h3 small{color:var(--mu);font-weight:400}
+.mt{color:var(--mu);font-size:14px}
+.ch{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.ch button{border:1px solid var(--li);background:transparent;border-radius:99px;padding:1px 9px;font-size:13px;color:var(--mu);cursor:pointer}
+.ch button:hover{color:var(--or);border-color:var(--or)}
+.im{text-align:right;font-size:13px;color:var(--mu);white-space:nowrap}
+.im b{display:block;font-size:15px}
+.su{color:var(--ve)}.gi{color:#ff6b6b}
+.st{letter-spacing:2px;background:linear-gradient(90deg,var(--ve) var(--p),#333 var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.dt{grid-column:1/-1;display:none;font-size:14px;line-height:1.7;color:var(--mu);border-top:1px solid var(--li);padding-top:8px}
+.aperto .dt{display:block}
+.dt a{color:var(--tx);cursor:pointer;border-bottom:1px solid var(--li)}
+.dt a:hover{color:var(--or)}
+.altri{display:block;width:100%;padding:11px;border-radius:12px;border:1px dashed var(--or);background:0;color:var(--or);cursor:pointer;margin:10px 0}
+.vuoto{text-align:center;color:var(--mu);padding:30px}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:0 12px calc(env(safe-area-inset-bottom,0px) + 30px)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="dots"><i></i><i></i><i></i></div>
+  <h1>FILM VISTI</h1>
+  <p>I miei voti su Letterboxd, arricchiti con OMDb</p>
+  <div class="kpi" id="kpi"></div>
+</header>
+<div class="barra"><div>
+  <input id="q" type="search" placeholder="Cerca titolo, regista, attore, genere, nazione…" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div class="fl"><select id="fd"></select><select id="fg"></select><select id="fv"></select><select id="fo"></select></div>
+</div></div>
+<main id="app"></main>
+<footer id="pie"></footer>
+
+<script id="dati" type="application/json">__DATI_JSON__</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('dati').textContent), F = D.film, $ = i => document.getElementById(i);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const lst = s => s ? s.split(',').map(x => x.trim()).filter(Boolean) : [];
+const col = r => r >= 4.5 ? '#00e054' : r >= 3.5 ? '#40bcf4' : r >= 2.5 ? '#98a1b8' : '#ff6b6b';
+
+F.forEach((f, n) => {
+  f.n = n; f.dc = Math.floor(f.y / 10) * 10;
+  f.D = lst(f.di); f.A = lst(f.a); f.G = lst(f.g); f.C = lst(f.c);
+  f.df = f.i == null ? null : f.r - f.i / 2;     // il tuo voto (su 5) meno IMDb (su 10, diviso 2)
+  f._t = norm([f.t, f.y, f.dc + 's', f.di, f.w, f.a, f.g, f.c, f.r + ' stelle'].join('|'));
+});
+
+/* ---------- statistiche (calcolate una volta) ---------- */
+const grp = fn => { const m = new Map();
+  for (const f of F) for (const k of [].concat(fn(f))) { if (k == null || k === '') continue;
+    const o = m.get(k) || {n: 0, s: 0}; o.n++; o.s += f.r; m.set(k, o); }
+  return [...m]; };
+const avg = o => (o.s / o.n).toFixed(2);
+const bars = (rows, mx) => '<div>' + rows.map(r => `<div class="br"><span${r.q ? ` class="lk" data-q="${esc(r.q)}"` : ''} title="${esc(r.l)}">${esc(r.l)}</span><div class="tr"><i style="width:${Math.max(2, r.v / mx * 100)}%"></i></div><b>${r.t}</b></div>`).join('') + '</div>';
+const box = (t, h) => `<section class="card"><h2>${t}</h2>${h}</section>`;
+const maxv = a => Math.max(...a.map(x => x.v));
+
+const STATS = (() => {
+  const voti = grp(f => f.r).sort((a, b) => a[0] - b[0]).map(([k, o]) => ({l: '★ ' + k, v: o.n, t: o.n}));
+  const dec = grp(f => f.dc).sort((a, b) => a[0] - b[0]);
+  const decN = dec.map(([k, o]) => ({l: k + 's', v: o.n, t: o.n}));
+  const decM = dec.map(([k, o]) => ({l: k + 's', v: +avg(o), t: avg(o)}));
+  const gen = grp(f => f.G).filter(x => x[1].n >= 5).sort((a, b) => avg(b[1]) - avg(a[1])).slice(0, 10)
+    .map(([k, o]) => ({l: k, q: k, v: +avg(o), t: avg(o) + ' · ' + o.n}));
+  const top = fn => grp(fn).sort((a, b) => b[1].n - a[1].n || avg(b[1]) - avg(a[1])).slice(0, 8)
+    .map(([k, o]) => ({l: k, q: k, v: o.n, t: o.n + ' · ★ ' + avg(o)}));
+  const reg = top(f => f.D), att = top(f => f.A);
+  const con = F.filter(f => f.df != null).sort((a, b) => b.df - a.df);
+  const su = con.slice(0, 6).map(f => ({l: f.t + ' (' + f.y + ')', q: f.t, v: f.df, t: '+' + f.df.toFixed(1)}));
+  const gi = con.slice(-6).reverse().map(f => ({l: f.t + ' (' + f.y + ')', q: f.t, v: -f.df, t: f.df.toFixed(1)}));
+  return box('Distribuzione dei voti', bars(voti, maxv(voti))) + box('Film per decennio', bars(decN, maxv(decN))) +
+    box('Voto medio per decennio', bars(decM, 5)) + box('Generi: voto medio', bars(gen, 5)) +
+    box('Registi più visti', bars(reg, maxv(reg))) + box('Attori più visti', bars(att, maxv(att))) +
+    (su.length ? box('Più sopra IMDb', bars(su, maxv(su))) + box('Più sotto IMDb', bars(gi, maxv(gi))) : '');
+})();
+
+/* ---------- filtri e lista ---------- */
+const S = {q: '', d: '', g: '', v: 0, o: 'v', n: 40};
+const ORD = {v: (a, b) => b.r - a.r || b.y - a.y, a: (a, b) => b.y - a.y, aa: (a, b) => a.y - b.y,
+  t: (a, b) => a.t.localeCompare(b.t, 'it'), i: (a, b) => (b.df ?? -9) - (a.df ?? -9)};
+const filtra = () => { const T = norm(S.q).split(/\s+/).filter(Boolean);
+  return F.filter(f => (!S.d || f.dc == S.d) && (!S.g || f.G.includes(S.g)) && f.r >= S.v && T.every(t => f._t.includes(t))).sort(ORD[S.o]); };
+const link = a => a.map(x => `<a data-q="${esc(x)}">${esc(x)}</a>`).join(', ');
+const filmHtml = f => {
+  const im = f.i == null ? '' : `<b class="${f.df >= 0 ? 'su' : 'gi'}">${f.df >= 0 ? '▲' : '▼'} ${Math.abs(f.df).toFixed(1)}</b>IMDb ${f.i}`;
+  return `<article class="film"><div class="vt" style="--c:${col(f.r)}">${f.r.toFixed(1)}</div><div><h3>${esc(f.t)} <small>${f.y}</small></h3>` +
+    `<div class="mt">${esc(f.di || '')}${f.d ? ' · ' + Math.round(f.d) + ' min' : ''}</div>` +
+    `<div class="ch">${f.G.map(g => `<button data-q="${esc(g)}">${esc(g)}</button>`).join('')}</div></div><div class="im">${im}</div>` +
+    `<div class="dt"><span class="st" style="--p:${f.r * 20}%">★★★★★</span><br>` +
+    (f.C.length ? '<b>Paese:</b> ' + link(f.C) + '<br>' : '') + (f.D.length ? '<b>Regia:</b> ' + link(f.D) + '<br>' : '') +
+    (f.w ? '<b>Sceneggiatura:</b> ' + esc(f.w.split(',').join(', ')) + '<br>' : '') + (f.A.length ? '<b>Cast:</b> ' + link(f.A) : '') + '</div></article>';
+};
+function render() {
+  const L = filtra(), attivo = S.q || S.d || S.g || S.v;
+  let h = attivo ? '' : '<div class="gr" style="margin-top:8px">' + STATS + '</div>';
+  h += `<div class="sez"><h2>${attivo ? 'Risultati' : 'Tutti i film'}</h2><small>${L.length} film</small></div>`;
+  h += L.length ? L.slice(0, S.n).map(filmHtml).join('') : '<div class="vuoto">Nessun film trovato.</div>';
+  if (L.length > S.n) h += `<button class="altri" data-more>Mostra altri (${L.length - S.n})</button>`;
+  $('app').innerHTML = h;
+}
+
+/* ---------- intestazione e controlli ---------- */
+const ore = Math.round(F.reduce((a, f) => a + (f.d || 0), 0) / 60);
+$('kpi').innerHTML = [[F.length, 'film'], [(F.reduce((a, f) => a + f.r, 0) / F.length).toFixed(2), 'voto medio'], [ore, 'ore di film'],
+  [new Set(F.flatMap(f => f.D)).size, 'registi'], [new Set(F.flatMap(f => f.C)).size, 'paesi'], [F.filter(f => f.r === 5).length, '5 stelle']]
+  .map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+const opz = (id, t, v) => $(id).innerHTML = `<option value="">${t}</option>` + v.map(([k, l]) => `<option value="${esc(k)}">${esc(l)}</option>`).join('');
+opz('fd', 'Decennio', [...new Set(F.map(f => f.dc))].sort().map(d => [d, d + 's']));
+opz('fg', 'Genere', [...new Set(F.flatMap(f => f.G))].sort().map(g => [g, g]));
+opz('fv', 'Voto minimo', [3, 3.5, 4, 4.5, 5].map(v => [v, '★ ' + v + '+']));
+$('fo').innerHTML = '<option value="v">Voto più alto</option><option value="a">Più recenti</option><option value="aa">Più vecchi</option><option value="t">Titolo A–Z</option><option value="i">Più sopra IMDb</option>';
+$('pie').textContent = 'Aggiornato il ' + (D.agg || '') + ' · Dati: Letterboxd e OMDb';
+
+const set = (k, v, el) => { S[k] = v; S.n = 40; if (el) $(el).classList.toggle('on', !!v && k !== 'o'); render(); };
+$('q').addEventListener('input', e => set('q', e.target.value));
+$('fd').addEventListener('change', e => set('d', e.target.value, 'fd'));
+$('fg').addEventListener('change', e => set('g', e.target.value, 'fg'));
+$('fv').addEventListener('change', e => set('v', +e.target.value || 0, 'fv'));
+$('fo').addEventListener('change', e => set('o', e.target.value));
+$('app').addEventListener('click', e => {
+  const q = e.target.closest('[data-q]');
+  if (q) { $('q').value = q.dataset.q; set('q', q.dataset.q); window.scrollTo(0, 0); return; }
+  if (e.target.closest('[data-more]')) { S.n += 40; render(); return; }
+  const f = e.target.closest('.film'); if (f) f.classList.toggle('aperto');
+});
+render();
+})();
+</script>
+</body>
+</html>
