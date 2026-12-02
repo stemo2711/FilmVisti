@@ -16,6 +16,7 @@ import pandas as pd
 SITE = pathlib.Path("site")
 DATI = pathlib.Path("api_data.csv")
 TEMPLATE = pathlib.Path("home_template.html")
+LISTE = pathlib.Path("liste_pubblicate.json")   # creato da prepara_liste.py (facoltativo)
 
 # colonna del CSV -> chiave corta usata nella pagina
 CAMPI = {"Title": "t", "Year": "y", "Duration": "d", "Country": "c", "Director": "di",
@@ -32,6 +33,8 @@ def main():
 
     dati = {"film": film,
             "agg": datetime.datetime.now(datetime.timezone.utc).strftime("%d/%m/%Y %H:%M UTC")}
+    if LISTE.exists():
+        dati["liste"] = json.loads(LISTE.read_text(encoding="utf-8"))
     js = json.dumps(dati, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     SITE.mkdir(exist_ok=True)

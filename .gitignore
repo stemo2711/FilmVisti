@@ -11,4 +11,6 @@
 !build_site.py
 !requirements.txt
 !.github/workflows/*.yml
+!prepara_liste.py
+!liste_pubblicate.json
 site/

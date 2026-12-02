@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "api_data.csv"
+      - "liste_pubblicate.json"
       - "build_site.py"
       - "home_template.html"
       - "requirements.txt"

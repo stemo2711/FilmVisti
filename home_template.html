@@ -66,6 +66,10 @@ main{max-width:900px;margin:auto;padding:4px 12px 40px}
 .dt a:hover{color:var(--or)}
 .altri{display:block;width:100%;padding:11px;border-radius:12px;border:1px dashed var(--or);background:0;color:var(--or);cursor:pointer;margin:10px 0}
 .vuoto{text-align:center;color:var(--mu);padding:30px}
+.liste{display:flex;flex-wrap:wrap;gap:6px}
+.liste button{border:1px solid var(--li);background:transparent;border-radius:99px;padding:5px 13px;cursor:pointer}
+.liste button:hover{border-color:var(--or);color:var(--or)}
+.liste small{color:var(--mu)}
 footer{text-align:center;color:var(--mu);font-size:13px;padding:0 12px calc(env(safe-area-inset-bottom,0px) + 30px)}
 </style>
 </head>
@@ -130,15 +134,21 @@ const STATS = (() => {
 })();
 
 /* ---------- filtri e lista ---------- */
-const S = {q: '', d: '', g: '', v: 0, o: 'v', n: 40};
+const S = {q: '', d: '', g: '', v: 0, o: 'v', n: 40, l: ''};
+const LS = D.liste || [];                         // liste Letterboxd pubblicate
+LS.forEach(l => l.m = new Map(l.film.map(([t, y], i) => [t + '|' + y, i + 1])));
+let LL = null;                                    // lista aperta (o null)
+const listeCard = LS.length ? `<section class="card" style="margin:8px 0"><h2>Le mie liste</h2><div class="liste">${LS.map((l, i) => `<button data-l="${i}">${esc(l.n)} <small>${l.film.length}</small></button>`).join('')}</div></section>` : '';
+const listaHead = () => `<section class="card" style="margin:8px 0"><h2>${esc(LL.n)}</h2>${LL.d ? `<p class="mt">${esc(LL.d)}</p>` : ''}<button class="altri" data-l="">✕ Chiudi la lista</button></section>`;
 const ORD = {v: (a, b) => b.r - a.r || b.y - a.y, a: (a, b) => b.y - a.y, aa: (a, b) => a.y - b.y,
-  t: (a, b) => a.t.localeCompare(b.t, 'it'), i: (a, b) => (b.df ?? -9) - (a.df ?? -9)};
+  t: (a, b) => a.t.localeCompare(b.t, 'it'), i: (a, b) => (b.df ?? -9) - (a.df ?? -9),
+  p: (a, b) => LL.m.get(a.t + '|' + a.y) - LL.m.get(b.t + '|' + b.y)};
 const filtra = () => { const T = norm(S.q).split(/\s+/).filter(Boolean);
-  return F.filter(f => (!S.d || f.dc == S.d) && (!S.g || f.G.includes(S.g)) && f.r >= S.v && T.every(t => f._t.includes(t))).sort(ORD[S.o]); };
+  return F.filter(f => (!S.d || f.dc == S.d) && (!S.g || f.G.includes(S.g)) && f.r >= S.v && (!LL || LL.m.has(f.t + '|' + f.y)) && T.every(t => f._t.includes(t))).sort(ORD[S.o === 'p' && !LL ? 'v' : S.o]); };
 const link = a => a.map(x => `<a data-q="${esc(x)}">${esc(x)}</a>`).join(', ');
 const filmHtml = f => {
   const im = f.i == null ? '' : `<b class="${f.df >= 0 ? 'su' : 'gi'}">${f.df >= 0 ? '▲' : '▼'} ${Math.abs(f.df).toFixed(1)}</b>IMDb ${f.i}`;
-  return `<article class="film"><div class="vt" style="--c:${col(f.r)}">${f.r.toFixed(1)}</div><div><h3>${esc(f.t)} <small>${f.y}</small></h3>` +
+  return `<article class="film"><div class="vt" style="--c:${col(f.r)}">${f.r.toFixed(1)}</div><div><h3>${LL ? `<small>${LL.m.get(f.t + '|' + f.y)}.</small> ` : ''}${esc(f.t)} <small>${f.y}</small></h3>` +
     `<div class="mt">${esc(f.di || '')}${f.d ? ' · ' + Math.round(f.d) + ' min' : ''}</div>` +
     `<div class="ch">${f.G.map(g => `<button data-q="${esc(g)}">${esc(g)}</button>`).join('')}</div></div><div class="im">${im}</div>` +
     `<div class="dt"><span class="st" style="--p:${f.r * 20}%">★★★★★</span><br>` +
@@ -146,8 +156,9 @@ const filmHtml = f => {
     (f.w ? '<b>Sceneggiatura:</b> ' + esc(f.w.split(',').join(', ')) + '<br>' : '') + (f.A.length ? '<b>Cast:</b> ' + link(f.A) : '') + '</div></article>';
 };
 function render() {
-  const L = filtra(), attivo = S.q || S.d || S.g || S.v;
-  let h = attivo ? '' : '<div class="gr" style="margin-top:8px">' + STATS + '</div>';
+  LL = S.l === '' ? null : LS[S.l];
+  const L = filtra(), attivo = S.q || S.d || S.g || S.v || LL;
+  let h = LL ? listaHead() : attivo ? '' : listeCard + '<div class="gr" style="margin-top:8px">' + STATS + '</div>';
   h += `<div class="sez"><h2>${attivo ? 'Risultati' : 'Tutti i film'}</h2><small>${L.length} film</small></div>`;
   h += L.length ? L.slice(0, S.n).map(filmHtml).join('') : '<div class="vuoto">Nessun film trovato.</div>';
   if (L.length > S.n) h += `<button class="altri" data-more>Mostra altri (${L.length - S.n})</button>`;
@@ -163,7 +174,7 @@ const opz = (id, t, v) => $(id).innerHTML = `<option value="">${t}</option>` + v
 opz('fd', 'Decennio', [...new Set(F.map(f => f.dc))].sort().map(d => [d, d + 's']));
 opz('fg', 'Genere', [...new Set(F.flatMap(f => f.G))].sort().map(g => [g, g]));
 opz('fv', 'Voto minimo', [3, 3.5, 4, 4.5, 5].map(v => [v, '★ ' + v + '+']));
-$('fo').innerHTML = '<option value="v">Voto più alto</option><option value="a">Più recenti</option><option value="aa">Più vecchi</option><option value="t">Titolo A–Z</option><option value="i">Più sopra IMDb</option>';
+$('fo').innerHTML = '<option value="v">Voto più alto</option><option value="a">Più recenti</option><option value="aa">Più vecchi</option><option value="t">Titolo A–Z</option><option value="i">Più sopra IMDb</option><option value="p">Ordine della lista</option>';
 $('pie').textContent = 'Aggiornato il ' + (D.agg || '') + ' · Dati: Letterboxd e OMDb';
 
 const set = (k, v, el) => { S[k] = v; S.n = 40; if (el) $(el).classList.toggle('on', !!v && k !== 'o'); render(); };
@@ -175,6 +186,8 @@ $('fo').addEventListener('change', e => set('o', e.target.value));
 $('app').addEventListener('click', e => {
   const q = e.target.closest('[data-q]');
   if (q) { $('q').value = q.dataset.q; set('q', q.dataset.q); window.scrollTo(0, 0); return; }
+  const bl = e.target.closest('[data-l]');
+  if (bl) { S.l = bl.dataset.l; S.o = S.l === '' ? 'v' : 'p'; S.n = 40; $('fo').value = S.o; render(); window.scrollTo(0, 0); return; }
   if (e.target.closest('[data-more]')) { S.n += 40; render(); return; }
   const f = e.target.closest('.film'); if (f) f.classList.toggle('aperto');
 });
