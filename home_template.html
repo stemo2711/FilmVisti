@@ -125,7 +125,7 @@ const grp = fn => { const m = new Map();
     const o = m.get(k) || {n: 0, s: 0}; o.n++; o.s += f.r; m.set(k, o); }
   return [...m]; };
 const avg = o => (o.s / o.n).toFixed(2);
-const bars = (rows, mx) => '<div>' + rows.map(r => `<div class="br"><span${r.q ? ` class="lk" data-q="${esc(r.q)}"` : ''} title="${esc(r.l)}">${esc(r.l)}</span><div class="tr"><i style="width:${Math.max(2, r.v / mx * 100)}%"></i></div><b>${r.t}</b></div>`).join('') + '</div>';
+const bars = (rows, mx) => '<div>' + rows.map(r => `<div class="br"><span${r.q ? ` class="lk" data-q="${esc(r.q)}"` : ''} title="${esc(r.l)}">${esc(r.l)}</span><div class="tr"><i style="width:${Math.min(100, Math.max(2, r.v / mx * 100))}%"></i></div><b>${r.t}</b></div>`).join('') + '</div>';
 const box = (t, h) => `<section class="card"><h2>${t}</h2>${h}</section>`;
 const maxv = a => Math.max(...a.map(x => x.v));
 
@@ -219,7 +219,7 @@ function collRender() {
   let h = '';
   if (!(CS.q || CS.g || CS.f || CS.c || CS.p)) {
     const cg = fn => { const m = new Map(); for (const x of C.film) for (const k of [].concat(fn(x))) if (k != null && k !== '') m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
-    const cb = (a, n) => bars(a.slice(0, n).map(([k, v]) => ({l: k, q: k, v, t: v})), a.length ? a[0][1] : 1);
+    const cb = (a, n) => bars(a.slice(0, n).map(([k, v]) => ({l: k, q: k, v, t: v})), a.length ? Math.max(...a.map(x => x[1])) : 1);
     const voti = C.film.filter(x => x.r != null);
     h += '<div class="kpi" style="margin:8px 0">' + [[C.film.length, 'film'], [Math.round(C.film.reduce((a, x) => a + (x.d || 0), 0) / 60), 'ore di film'],
       [voti.length, 'valutati'], [voti.length ? (voti.reduce((a, x) => a + x.r, 0) / voti.length).toFixed(1) + '/' + s : '–', 'voto medio']]
