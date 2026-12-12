@@ -13,4 +13,6 @@
 !.github/workflows/*.yml
 !prepara_liste.py
 !liste_pubblicate.json
+!prepara_collezione.py
+!collezione.json
 site/

@@ -26,8 +26,8 @@ h1,h2,h3{font-family:var(--ti);font-weight:400;letter-spacing:.04em;margin:0}
 .kpi span{font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
 .barra{position:sticky;top:0;z-index:5;padding:10px 12px;background:linear-gradient(var(--bg) 80%,transparent)}
 .barra>div{max-width:900px;margin:auto}
-#q{width:100%;padding:13px 16px;font-size:18px;border-radius:14px;border:2px solid var(--li);background:var(--pan);outline:0}
-#q:focus{border-color:var(--or)}
+#q,#cq{width:100%;padding:13px 16px;font-size:18px;border-radius:14px;border:2px solid var(--li);background:var(--pan);outline:0}
+#q:focus,#cq:focus{border-color:var(--or)}
 .fl{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:8px}
 @media(min-width:640px){.fl{grid-template-columns:repeat(4,1fr)}}
 .fl select{padding:9px;border-radius:10px;border:1px solid var(--li);background:var(--pan)}
@@ -70,6 +70,16 @@ main{max-width:900px;margin:auto;padding:4px 12px 40px}
 .liste button{border:1px solid var(--li);background:transparent;border-radius:99px;padding:5px 13px;cursor:pointer}
 .liste button:hover{border-color:var(--or);color:var(--or)}
 .liste small{color:var(--mu)}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:8px;justify-content:center;margin:16px 0 0}
+.tabs button{padding:8px 22px;border-radius:99px;border:1px solid var(--li);background:var(--pan);cursor:pointer}
+.tabs .on{border-color:var(--or);color:var(--or)}
+.tw{overflow-x:auto;border:1px solid var(--li);border-radius:14px;background:var(--pan)}
+table{border-collapse:collapse;width:100%;min-width:780px;font-size:15px}
+th{text-align:left;padding:10px;font:400 18px var(--ti);letter-spacing:.05em;color:var(--or);cursor:pointer;white-space:nowrap;border-bottom:1px solid var(--li)}
+td{padding:8px 10px;border-bottom:1px solid var(--li)}
+tr:hover td{background:rgba(255,255,255,.03)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
 footer{text-align:center;color:var(--mu);font-size:13px;padding:0 12px calc(env(safe-area-inset-bottom,0px) + 30px)}
 </style>
 </head>
@@ -79,10 +89,15 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:0 12px calc(env(
   <h1>FILM VISTI</h1>
   <p>I miei voti su Letterboxd, arricchiti con OMDb</p>
   <div class="kpi" id="kpi"></div>
+  <nav class="tabs" id="tabs" hidden><button id="tf" class="on" data-v="film">Film visti</button><button id="tc" data-v="coll">Collezione</button></nav>
 </header>
-<div class="barra"><div>
+<div class="barra" id="bf"><div>
   <input id="q" type="search" placeholder="Cerca titolo, regista, attore, genere, nazione…" autocomplete="off" autocapitalize="off" spellcheck="false">
   <div class="fl"><select id="fd"></select><select id="fg"></select><select id="fv"></select><select id="fo"></select></div>
+</div></div>
+<div class="barra" id="bc" hidden><div>
+  <input id="cq" type="search" placeholder="Cerca nella collezione: titolo, regista, genere…" autocomplete="off" spellcheck="false">
+  <div class="fl"><select id="cg"></select><select id="cf"></select><select id="cc"></select><select id="cp"></select></div>
 </div></div>
 <main id="app"></main>
 <footer id="pie"></footer>
@@ -156,6 +171,7 @@ const filmHtml = f => {
     (f.w ? '<b>Sceneggiatura:</b> ' + esc(f.w.split(',').join(', ')) + '<br>' : '') + (f.A.length ? '<b>Cast:</b> ' + link(f.A) : '') + '</div></article>';
 };
 function render() {
+  if (VISTA === 'coll') return collRender();
   LL = S.l === '' ? null : LS[S.l];
   const L = filtra(), attivo = S.q || S.d || S.g || S.v || LL;
   let h = LL ? listaHead() : attivo ? '' : listeCard + '<div class="gr" style="margin-top:8px">' + STATS + '</div>';
@@ -177,6 +193,48 @@ opz('fv', 'Voto minimo', [3, 3.5, 4, 4.5, 5].map(v => [v, '★ ' + v + '+']));
 $('fo').innerHTML = '<option value="v">Voto più alto</option><option value="a">Più recenti</option><option value="aa">Più vecchi</option><option value="t">Titolo A–Z</option><option value="i">Più sopra IMDb</option><option value="p">Ordine della lista</option>';
 $('pie').textContent = 'Aggiornato il ' + (D.agg || '') + ' · Dati: Letterboxd e OMDb';
 
+/* ---------- collezione (home video) ---------- */
+let VISTA = 'film';
+const C = D.coll, CS = {q: '', g: '', f: '', c: '', p: '', k: 't', dir: 1};
+const COLS = [['t', 'Titolo'], ['di', 'Regista'], ['g', 'Genere'], ['y', 'Anno'], ['d', 'Min'], ['c', 'B/N'], ['p', 'Paese'], ['f', 'Formato'], ['r', 'Voto']];
+if (C) {
+  C.film.forEach(x => x._t = norm([x.t, x.di, x.g, x.y, x.c, x.p, x.f].join('|')));
+  $('tabs').hidden = false;
+  const vals = k => [...new Set(C.film.map(x => x[k]).filter(Boolean))].sort().map(v => [v, v]);
+  opz('cg', 'Genere', vals('g')); opz('cf', 'Formato', vals('f')); opz('cc', 'Colore / B/N', vals('c')); opz('cp', 'Paese', vals('p'));
+  $('cq').addEventListener('input', e => { CS.q = e.target.value; collRender(); });
+  [['cg', 'g'], ['cf', 'f'], ['cc', 'c'], ['cp', 'p']].forEach(([id, k]) => $(id).addEventListener('change', e => { CS[k] = e.target.value; collRender(); }));
+  $('tabs').addEventListener('click', e => {
+    const b = e.target.closest('[data-v]'); if (!b) return;
+    VISTA = b.dataset.v;
+    $('tf').classList.toggle('on', VISTA === 'film'); $('tc').classList.toggle('on', VISTA === 'coll');
+    $('bf').hidden = VISTA !== 'film'; $('bc').hidden = VISTA !== 'coll';
+    render(); window.scrollTo(0, 0);
+  });
+}
+function collRender() {
+  const T = norm(CS.q).split(/\s+/).filter(Boolean), s = C.scala;
+  const L = C.film.filter(x => (!CS.g || x.g === CS.g) && (!CS.f || x.f === CS.f) && (!CS.c || x.c === CS.c) && (!CS.p || x.p === CS.p) && T.every(t => x._t.includes(t)))
+    .sort((a, b) => { const u = a[CS.k], v = b[CS.k]; return (u == null) - (v == null) || (typeof u === 'string' ? u.localeCompare(v, 'it') : u - v) * CS.dir; });
+  let h = '';
+  if (!(CS.q || CS.g || CS.f || CS.c || CS.p)) {
+    const cg = fn => { const m = new Map(); for (const x of C.film) for (const k of [].concat(fn(x))) if (k != null && k !== '') m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
+    const cb = (a, n) => bars(a.slice(0, n).map(([k, v]) => ({l: k, q: k, v, t: v})), a.length ? a[0][1] : 1);
+    const voti = C.film.filter(x => x.r != null);
+    h += '<div class="kpi" style="margin:8px 0">' + [[C.film.length, 'film'], [Math.round(C.film.reduce((a, x) => a + (x.d || 0), 0) / 60), 'ore di film'],
+      [voti.length, 'valutati'], [voti.length ? (voti.reduce((a, x) => a + x.r, 0) / voti.length).toFixed(1) + '/' + s : '–', 'voto medio']]
+      .map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('') + '</div>';
+    h += '<div class="gr">' + box('Per formato', cb(cg(x => x.f), 8)) + box('Per genere', cb(cg(x => x.g), 8)) +
+      box('Per decennio', cb(cg(x => x.y == null ? null : Math.floor(x.y / 10) * 10 + 's').sort((a, b) => a[0].localeCompare(b[0])), 12)) +
+      box('Colore e B/N', cb(cg(x => x.c), 4)) + box('Paesi di produzione', cb(cg(x => x.p), 8)) + box('Registi più presenti', cb(cg(x => x.di), 8)) + '</div>';
+  }
+  h += `<div class="sez"><h2>La collezione</h2><small>${L.length} film</small></div><div class="tw"><table><thead><tr>` +
+    COLS.map(([k, n]) => `<th data-k="${k}">${n}${CS.k === k ? (CS.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('') + '</tr></thead><tbody>' +
+    L.map(x => `<tr><td>${esc(x.t)}</td><td class="lk" data-q="${esc(x.di)}">${esc(x.di)}</td><td>${esc(x.g)}</td><td class="n">${x.y ?? ''}</td><td class="n">${x.d ?? ''}</td><td>${esc(x.c)}</td><td>${esc(x.p)}</td><td>${esc(x.f)}</td><td class="n" style="color:${x.r == null ? 'inherit' : col(x.r / s * 5)}">${x.r == null ? '–' : x.r + '/' + s}</td></tr>`).join('') +
+    '</tbody></table></div>';
+  $('app').innerHTML = h;
+}
+
 const set = (k, v, el) => { S[k] = v; S.n = 40; if (el) $(el).classList.toggle('on', !!v && k !== 'o'); render(); };
 $('q').addEventListener('input', e => set('q', e.target.value));
 $('fd').addEventListener('change', e => set('d', e.target.value, 'fd'));
@@ -184,7 +242,10 @@ $('fg').addEventListener('change', e => set('g', e.target.value, 'fg'));
 $('fv').addEventListener('change', e => set('v', +e.target.value || 0, 'fv'));
 $('fo').addEventListener('change', e => set('o', e.target.value));
 $('app').addEventListener('click', e => {
+  const th = e.target.closest('th[data-k]');
+  if (th) { CS.dir = CS.k === th.dataset.k ? -CS.dir : 1; CS.k = th.dataset.k; collRender(); return; }
   const q = e.target.closest('[data-q]');
+  if (q && VISTA === 'coll') { $('cq').value = CS.q = q.dataset.q; collRender(); window.scrollTo(0, 0); return; }
   if (q) { $('q').value = q.dataset.q; set('q', q.dataset.q); window.scrollTo(0, 0); return; }
   const bl = e.target.closest('[data-l]');
   if (bl) { S.l = bl.dataset.l; S.o = S.l === '' ? 'v' : 'p'; S.n = 40; $('fo').value = S.o; render(); window.scrollTo(0, 0); return; }

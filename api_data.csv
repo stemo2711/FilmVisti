@@ -34,8 +34,8 @@ A Cure for Wellness,2010',2016,146.0,"Germany,Luxembourg,United States",Gore Ver
 A Fistful of Dollars,1960',1964,99.0,"Italy,Spain,West Germany",Sergio Leone,"Adriano Bolzoni,Mark Lowell,Vctor Andrs Catena","Clint Eastwood,Gian Maria Volont,Marianne Koch","Action,Drama,Western",4.0,7.9
 A History of Violence,2000',2005,96.0,"United States,Canada,United Kingdom,Germany",David Cronenberg,"John Wagner,Vince Locke,Josh Olson","Viggo Mortensen,Maria Bello,Ed Harris","Action,Crime,Drama",4.0,7.4
 A Midsummer Night's Sex Comedy,1980',1982,88.0,United States,Woody Allen,Woody Allen,"Woody Allen,Mia Farrow,Jos Ferrer",Comedy,4.0,6.6
-A Nightmare on Elm Street,1980',1984,91.0,United States,Wes Craven,Wes Craven,"Heather Langenkamp,Johnny Depp,Robert Englund",Horror,3.5,7.4
 A Nightmare on Elm Street,2010',2010,95.0,United States,Samuel Bayer,"Wesley Strick,Eric Heisserer,Wes Craven","Jackie Earle Haley,Rooney Mara,Kyle Gallner","Crime,Drama,Horror",1.5,5.2
+A Nightmare on Elm Street,1980',1984,91.0,United States,Wes Craven,Wes Craven,"Heather Langenkamp,Johnny Depp,Robert Englund",Horror,3.5,7.4
 A Perfect World,1990',1993,138.0,United States,Clint Eastwood,John Lee Hancock,"Kevin Costner,Clint Eastwood,Laura Dern","Crime,Drama,Thriller",4.0,7.5
 A Prophet,2000',2009,155.0,"France,Italy",Jacques Audiard,"Thomas Bidegain,Jacques Audiard,Abdel Raouf Dafri","Tahar Rahim,Niels Arestrup,Adel Bencherif","Crime,Drama",4.5,7.8
 A Pure Formality,1990',1994,108.0,"Italy,France",Giuseppe Tornatore,"Giuseppe Tornatore,Pascal Quignard","Grard Depardieu,Roman Polanski,Sergio Rubini","Crime,Drama,Thriller",3.5,7.5
@@ -215,6 +215,7 @@ Breakfast at Tiffany's,1960',1961,115.0,United States,Blake Edwards,"Truman Capo
 Breaking the Waves,1990',1996,153.0,"Denmark,Sweden,France,Netherlands,Norway,Iceland,United Kingdom,Finland,Italy,Belgium,Germany,Switzerland,United States",Lars von Trier,"Lars von Trier,Peter Asmussen,David Pirie","Emily Watson,Stellan Skarsgård,Katrin Cartlidge",Drama,4.5,7.8
 Breathless,1960',1960,90.0,France,Jean-Luc Godard,"Franois Truffaut,Jean-Luc Godard,Claude Chabrol","Jean-Paul Belmondo,Jean Seberg,Van Doude","Crime,Drama",4.5,7.7
 Brick,2000',2005,110.0,United States,Rian Johnson,Rian Johnson,"Joseph Gordon-Levitt,Lukas Haas,Emilie de Ravin","Crime,Drama,Mystery",3.0,7.1
+Bridge of Spies,2010',2015,142.0,"Germany,India,United States,United Kingdom",Steven Spielberg,"Matt Charman,Ethan Coen,Joel Coen","Tom Hanks,Mark Rylance,Alan Alda","Drama,History,Thriller",4.5,7.6
 Bridge to Terabithia,2000',2007,96.0,"United States,New Zealand",Gabor Csupo,"Jeff Stockwell,David Paterson,Katherine Paterson","Josh Hutcherson,AnnaSophia Robb,Zooey Deschanel","Drama,Family,Fantasy",3.0,7.2
 Bringing Out the Dead,1990',1999,121.0,United States,Martin Scorsese,"Joe Connelly,Paul Schrader","Nicolas Cage,Patricia Arquette,John Goodman","Drama,Thriller",3.5,6.9
 Bringing Up Baby,1930',1938,102.0,United States,Howard Hawks,"Dudley Nichols,Hagar Wilde","Katharine Hepburn,Cary Grant,Charles Ruggles",Comedy,4.0,7.8
@@ -270,7 +271,7 @@ Chicken Little,2000',2005,81.0,United States,Mark Dindal,"Mark Dindal,Mark Kenne
 Chicken Run,2000',2000,84.0,"United Kingdom,France,United States","Peter Lord,Nick Park","Peter Lord,Nick Park,Karey Kirkpatrick","Mel Gibson,Julia Sawalha,Phil Daniels","Animation,Adventure,Comedy",3.5,7.1
 Child's Play,1980',1988,87.0,United States,Tom Holland,"Don Mancini,John Lafia,Tom Holland","Catherine Hicks,Chris Sarandon,Alex Vincent","Horror,Thriller",3.5,6.7
 Children of Men,2000',2006,109.0,"United States,United Kingdom,Japan",Alfonso Cuarn,"Alfonso Cuarn,Timothy J. Sexton,David Arata","Julianne Moore,Clive Owen,Chiwetel Ejiofor","Action,Drama,Sci-Fi",5.0,7.9
-Chinatown,1970',1974,130.0,United States,Roman Polanski,"Robert Towne,Roman Polanski","Jack Nicholson,Faye Dunaway,John Huston","Drama,Mystery,Thriller",4.5,8.1
+Chinatown,1970',1974,130.0,United States,Roman Polanski,"Robert Towne,Roman Polanski","Jack Nicholson,Faye Dunaway,John Huston","Drama,Mystery,Thriller",5.0,8.1
 Christine,1980',1983,110.0,United States,John Carpenter,"Stephen King,Bill Phillips","Keith Gordon,John Stockwell,Alexandra Paul","Horror,Thriller",4.0,6.8
 Chungking Express,1990',1994,102.0,Hong Kong,Kar-Wai Wong,Kar-Wai Wong,"Brigitte Lin,Takeshi Kaneshiro,Tony Leung Chiu-wai","Comedy,Crime,Drama",5.0,8.0
 Cinderella,1950',1950,74.0,United States,"Clyde Geronimi,Wilfred Jackson,Hamilton Luske","Charles Perrault,Bill Peet,Erdman Penner","Ilene Woods,James MacDonald,Eleanor Audley","Animation,Family,Fantasy",3.5,7.3
@@ -511,6 +512,7 @@ Get Out,2010',2017,104.0,"United States,Japan",Jordan Peele,Jordan Peele,"Daniel
 Ghost,1990',1990,127.0,United States,Jerry Zucker,Bruce Joel Rubin,"Patrick Swayze,Demi Moore,Whoopi Goldberg","Drama,Fantasy,Romance",2.0,7.1
 Ghost Dog: The Way of the Samurai,1990',1999,116.0,"France,Germany,United States,Japan",Jim Jarmusch,Jim Jarmusch,"Forest Whitaker,Henry Silva,John Tormey","Crime,Drama",5.0,7.5
 Ghost in the Shell,1990',1995,83.0,"Japan,United Kingdom","Mizuho Nishikubo,Mamoru Oshii","Shirow Masamune,Kazunori It","Atsuko Tanaka,Iemasa Kayumi,Akio tsuka","Animation,Action,Crime",4.0,7.9
+Ghostbusters,1980',1984,105.0,United States,Ivan Reitman,"Dan Aykroyd,Harold Ramis","Bill Murray,Dan Aykroyd,Sigourney Weaver","Action,Comedy,Fantasy",3.5,7.8
 Ghosts of Mars,2000',2001,98.0,United States,John Carpenter,"Larry Sulkis,John Carpenter","Natasha Henstridge,Ice Cube,Pam Grier","Action,Horror,Sci-Fi",3.0,4.9
 Giant,1950',1956,201.0,United States,George Stevens,"Edna Ferber,Fred Guiol,Ivan Moffat","Elizabeth Taylor,Rock Hudson,James Dean","Drama,Western",3.5,7.6
 Gilda,1940',1946,110.0,United States,Charles Vidor,"E.A. Ellington,Jo Eisinger,Marion Parsonnet","Rita Hayworth,Glenn Ford,George Macready","Drama,Film-Noir,Romance",4.5,7.6
@@ -584,6 +586,7 @@ Hellraiser,1980',1987,94.0,United Kingdom,Clive Barker,Clive Barker,"Andrew Robi
 Hellraiser III: Hell on Earth,1990',1992,93.0,"United Kingdom,United States",Anthony Hickox,"Peter Atkins,Tony Randel,Clive Barker","Terry Farrell,Doug Bradley,Kevin Bernhardt",Horror,2.5,5.5
 Hellraiser: Bloodline,1990',1996,85.0,"United Kingdom,United States",Kevin Yagher,Peter Atkins,"Bruce Ramsay,Valentina Vargas,Doug Bradley","Horror,Sci-Fi",1.5,5.1
 Her,2010',2013,126.0,United States,Spike Jonze,Spike Jonze,"Joaquin Phoenix,Amy Adams,Scarlett Johansson","Drama,Romance,Sci-Fi",4.5,8.0
+Her Private Hell,2020',2026,110.0,"Denmark,United Kingdom,United States",Nicolas Winding Refn,"Nicolas Winding Refn,Esti Giordani","Sophie Thatcher,Charles Melton,Havana Rose Liu","Crime,Drama,Horror",3.0,4.5
 Hercules,1990',1997,93.0,United States,"Ron Clements,John Musker","Ron Clements,John Musker,Don McEnery","Tate Donovan,Susan Egan,James Woods","Animation,Action,Adventure",4.5,7.3
 Hereditary,2010',2018,127.0,United States,Ari Aster,Ari Aster,"Toni Collette,Milly Shapiro,Gabriel Byrne","Drama,Horror,Mystery",3.5,7.3
 "Hi, Mom!",1970',1970,87.0,United States,Brian De Palma,"Brian De Palma,Charles Hirsch","Robert De Niro,Allen Garfield,Lara Parker","Comedy,Drama",3.0,6.1
@@ -657,7 +660,7 @@ Infernal Affairs III,2000',2003,118.0,"Hong Kong,China,Taiwan","Wai Keung Lau,Al
 Inglourious Basterds,2000',2009,153.0,"United States,Germany",Quentin Tarantino,Quentin Tarantino,"Brad Pitt,Diane Kruger,Eli Roth","Adventure,Drama,War",4.5,8.4
 Inherent Vice,2010',2014,148.0,United States,Paul Thomas Anderson,"Paul Thomas Anderson,Thomas Pynchon","Joaquin Phoenix,Josh Brolin,Owen Wilson","Comedy,Crime,Drama",4.5,6.6
 Inland Empire,2000',2006,180.0,"France,Poland,United States",David Lynch,David Lynch,"Karolina Gruszka,Krzysztof Majchrzak,Grace Zabriskie","Drama,Fantasy,Mystery",3.5,6.8
-Inside Llewyn Davis,2010',2013,104.0,"United States,United Kingdom,France","Ethan Coen,Joel Coen","Joel Coen,Ethan Coen","Oscar Isaac,Carey Mulligan,John Goodman","Drama,Music",4.0,7.4
+Inside Llewyn Davis,2010',2013,104.0,"United States,United Kingdom,France","Ethan Coen,Joel Coen","Joel Coen,Ethan Coen","Oscar Isaac,Carey Mulligan,John Goodman","Drama,Music",4.5,7.4
 Inside Man,2000',2006,129.0,United States,Spike Lee,Russell Gewirtz,"Denzel Washington,Clive Owen,Jodie Foster","Crime,Drama,Mystery",3.5,7.6
 Inside Out,2010',2015,95.0,United States,"Pete Docter,Ronnie Del Carmen","Pete Docter,Ronnie Del Carmen,Meg LeFauve","Amy Poehler,Bill Hader,Lewis Black","Animation,Adventure,Comedy",3.5,8.1
 Insomnia,2000',2002,118.0,"United States,United Kingdom",Christopher Nolan,"Hillary Seitz,Nikolaj Frobenius,Erik Skjoldbjrg","Al Pacino,Robin Williams,Hilary Swank","Drama,Mystery,Thriller",3.0,7.2
@@ -685,7 +688,7 @@ Ivan's Childhood,1960',1962,95.0,Soviet Union,"Andrei Tarkovsky,Eduard Abalov","
 Jack Frost,1990',1998,101.0,United States,Troy Miller,"Mark Steven Johnson,Steve Bloom,Jonathan Roberts","Michael Keaton,Kelly Preston,Joseph Cross","Comedy,Drama,Family",2.0,5.4
 Jack Reacher,2010',2012,130.0,United States,Christopher McQuarrie,"Lee Child,Christopher McQuarrie","Tom Cruise,Rosamund Pike,Richard Jenkins","Action,Mystery,Thriller",3.0,7.0
 Jackie Brown,1990',1997,154.0,United States,Quentin Tarantino,"Quentin Tarantino,Elmore Leonard","Pam Grier,Samuel L. Jackson,Robert Forster","Crime,Drama,Thriller",5.0,7.5
-Jaws,1970',1975,124.0,United States,Steven Spielberg,"Peter Benchley,Carl Gottlieb","Roy Scheider,Robert Shaw,Richard Dreyfuss","Adventure,Drama,Thriller",4.5,8.1
+Jaws,1970',1975,124.0,United States,Steven Spielberg,"Peter Benchley,Carl Gottlieb","Roy Scheider,Robert Shaw,Richard Dreyfuss","Adventure,Drama,Thriller",5.0,8.1
 Jeremiah Johnson,1970',1972,108.0,United States,Sydney Pollack,"Vardis Fisher,Raymond W. Thorp,Robert Bunker","Robert Redford,Will Geer,Delle Bolton","Adventure,Drama,Western",4.5,7.6
 Jersey Boys,2010',2014,134.0,United States,Clint Eastwood,"Marshall Brickman,Rick Elice","John Lloyd Young,Erich Bergen,Michael Lomenda","Biography,Drama,Music",3.5,6.8
 John Wick,2010',2014,101.0,United States,Chad Stahelski,Derek Kolstad,"Keanu Reeves,Michael Nyqvist,Alfie Allen","Action,Crime,Thriller",3.5,7.4
@@ -704,6 +707,7 @@ Jumanji,1990',1995,104.0,United States,Joe Johnston,"Jonathan Hensleigh,Greg Tay
 Jurassic Park,1990',1993,127.0,United States,Steven Spielberg,"Michael Crichton,David Koepp","Sam Neill,Laura Dern,Jeff Goldblum","Action,Adventure,Sci-Fi",3.5,8.2
 Juror #2,2020',2024,114.0,United States,Clint Eastwood,Jonathan Abrams,"Nicholas Hoult,Toni Collette,Zoey Deutch","Crime,Drama",4.0,6.8
 Kanal,1950',1957,91.0,Poland,Andrzej Wajda,Jerzy Stefan Stawinski,"Teresa Izewska,Tadeusz Janczar,Wienczyslaw Glinski","Drama,War",4.0,7.9
+Kes,1960',1969,111.0,United Kingdom,Ken Loach,"Barry Hines,Ken Loach,Tony Garnett","David Bradley,Brian Glover,Freddie Fletcher","Drama,Family",4.5,7.9
 Kill Bill: The Whole Bloody Affair,2020',2025,253.0,United States,Quentin Tarantino,"Quentin Tarantino,Uma Thurman","Vivica A. Fox,Ambrosia Kelley,Michael Parks","Action,Crime,Thriller",4.5,8.7
 Kill Bill: Vol. 1,2000',2003,111.0,"United States,China",Quentin Tarantino,"Quentin Tarantino,Uma Thurman","Uma Thurman,David Carradine,Daryl Hannah","Action,Crime,Thriller",4.0,8.2
 Kill Bill: Vol. 2,2000',2004,137.0,United States,Quentin Tarantino,"Quentin Tarantino,Uma Thurman","Uma Thurman,David Carradine,Michael Madsen","Action,Crime,Thriller",4.0,8.0
@@ -819,6 +823,7 @@ McCabe & Mrs. Miller,1970',1971,120.0,United States,Robert Altman,"Edmund Naught
 Mean Streets,1970',1973,112.0,United States,Martin Scorsese,"Martin Scorsese,Mardik Martin","Robert De Niro,Harvey Keitel,David Proval","Crime,Drama,Thriller",4.0,7.2
 Meet Dave,2000',2008,90.0,United States,Brian Robbins,"Rob Greenberg,Bill Corbett","Eddie Murphy,Elizabeth Banks,Gabrielle Union","Adventure,Comedy,Family",2.0,5.1
 Meet the Robinsons,2000',2007,95.0,United States,Stephen J. Anderson,"Jon Bernstein,Michelle Bochner Spitz,Don Hall","Daniel Hansen,Wesley Singerman,Angela Bassett","Animation,Adventure,Comedy",3.0,6.8
+Meg 2: The Trench,2020',2023,116.0,"United States,China,Thailand,Germany,Canada,United Kingdom",Ben Wheatley,"Jon Hoeber,Erich Hoeber,Dean Georgaris","Jason Statham,Jing Wu,Shuya Sophia Cai","Action,Adventure,Horror",0.5,5.0
 Megalopolis,2020',2024,138.0,United States,Francis Ford Coppola,Francis Ford Coppola,"Adam Driver,Giancarlo Esposito,Nathalie Emmanuel","Drama,Fantasy,Sci-Fi",4.0,5.1
 Megamind,2010',2010,95.0,"United States,Australia",Tom McGrath,"Alan Schoolcraft,Brent Simons","Will Ferrell,Jonah Hill,Brad Pitt","Animation,Action,Adventure",3.5,7.3
 Melancholia,2010',2011,135.0,"Denmark,Sweden,France,Germany",Lars von Trier,Lars von Trier,"Kirsten Dunst,Charlotte Gainsbourg,Kiefer Sutherland","Drama,Sci-Fi",3.5,7.1
@@ -843,7 +848,7 @@ Million Dollar Baby,2000',2004,132.0,United States,Clint Eastwood,"Paul Haggis,F
 Mimic,1990',1997,105.0,United States,Guillermo del Toro,"Donald A. Wollheim,Matthew Robbins,Guillermo del Toro","Mira Sorvino,Jeremy Northam,Alexander Goodwin","Horror,Sci-Fi",3.5,6.0
 Minority Report,2000',2002,145.0,United States,Steven Spielberg,"Scott Frank,Jon Cohen,Philip K. Dick","Tom Cruise,Colin Farrell,Samantha Morton","Action,Crime,Mystery",4.0,7.6
 Miracle in Milan,1950',1951,97.0,Italy,Vittorio De Sica,"Cesare Zavattini,Vittorio De Sica,Suso Cecchi D&apos;Amico","Emma Gramatica,Francesco Golisano,Paolo Stoppa","Comedy,Drama,Fantasy",4.0,7.6
-Misery,1990',1990,107.0,United States,Rob Reiner,"Stephen King,William Goldman","James Caan,Kathy Bates,Richard Farnsworth","Drama,Thriller",3.5,7.8
+Misery,1990',1990,107.0,United States,Rob Reiner,"Stephen King,William Goldman","James Caan,Kathy Bates,Richard Farnsworth","Drama,Thriller",4.0,7.8
 Mishima: A Life in Four Chapters,1980',1985,120.0,"United States,Japan",Paul Schrader,"Chieko Schrader,Paul Schrader,Leonard Schrader","Ken Ogata,Masayuki Shionoya,Hiroshi Mikami","Biography,Drama",4.0,7.9
 Miss Peregrine's Home for Peculiar Children,2010',2016,127.0,"United States,United Kingdom,Belgium,Canada",Tim Burton,"Ransom Riggs,Jane Goldman","Eva Green,Asa Butterfield,Samuel L. Jackson","Adventure,Drama,Family",3.0,6.7
 Mission: Impossible,1990',1996,110.0,United States,Brian De Palma,"Bruce Geller,David Koepp,Steven Zaillian","Tom Cruise,Jon Voight,Emmanuelle Bart","Action,Adventure,Thriller",4.0,7.2
@@ -982,8 +987,8 @@ Persona,1960',1966,83.0,Sweden,Ingmar Bergman,Ingmar Bergman,"Bibi Andersson,Liv
 Peter Pan,1950',1953,77.0,United States,"Clyde Geronimi,Wilfred Jackson,Hamilton Luske","J.M. Barrie,Ted Sears,Erdman Penner","Bobby Driscoll,Kathryn Beaumont,Hans Conried","Animation,Adventure,Family",3.5,7.3
 Phantom Thread,2010',2017,130.0,"United States,China",Paul Thomas Anderson,Paul Thomas Anderson,"Vicky Krieps,Daniel Day-Lewis,Lesley Manville","Drama,Romance",5.0,7.4
 Picnic at Hanging Rock,1970',1975,115.0,Australia,Peter Weir,"Joan Lindsay,Cliff Green","Rachel Roberts,Anne-Louise Lambert,Vivean Gray","Drama,Mystery",4.0,7.4
-Pinocchio,1940',1940,88.0,United States,"Norman Ferguson,T. Hee,Wilfred Jackson","Carlo Collodi,Ted Sears,Otto Englander","Dickie Jones,Christian Rub,Mel Blanc","Animation,Adventure,Comedy",4.0,7.5
 Pinocchio,2010',2019,125.0,"Italy,France,United Kingdom,Belgium",Matteo Garrone,"Carlo Collodi,Matteo Garrone,Massimo Ceccherini","Federico Ielapi,Roberto Benigni,Rocco Papaleo","Drama,Family,Fantasy",3.0,6.3
+Pinocchio,1940',1940,88.0,United States,"Norman Ferguson,T. Hee,Wilfred Jackson","Carlo Collodi,Ted Sears,Otto Englander","Dickie Jones,Christian Rub,Mel Blanc","Animation,Adventure,Comedy",4.0,7.5
 Piranha 3D,2010',2010,88.0,"France,Japan,United States",Alexandre Aja,"Pete Goldfinger,Josh Stolberg","Elisabeth Shue,Jerry O'Connell,Richard Dreyfuss","Comedy,Horror",1.0,5.5
 Pirates of the Caribbean: At World's End,2000',2007,169.0,United States,Gore Verbinski,"Ted Elliott,Terry Rossio,Stuart Beattie","Johnny Depp,Orlando Bloom,Keira Knightley","Action,Adventure,Fantasy",3.0,7.1
 Pirates of the Caribbean: Dead Man's Chest,2000',2006,151.0,United States,Gore Verbinski,"Ted Elliott,Terry Rossio,Stuart Beattie","Johnny Depp,Orlando Bloom,Keira Knightley","Action,Adventure,Fantasy",3.5,7.4
@@ -1072,6 +1077,7 @@ Roma,2010',2018,135.0,"Mexico,United States",Alfonso Cuarn,Alfonso Cuarn,"Yalitz
 Roman Holiday,1950',1953,118.0,United States,William Wyler,"Dalton Trumbo,Ian McLellan Hunter,John Dighton","Gregory Peck,Audrey Hepburn,Eddie Albert","Comedy,Drama,Romance",3.5,8.0
 "Rome, Open City",1940',1945,103.0,Italy,Roberto Rossellini,"Sergio Amidei,Federico Fellini,Roberto Rossellini","Anna Magnani,Aldo Fabrizi,Marcello Pagliero","Drama,Thriller,War",5.0,8.0
 Romeo + Juliet,1990',1996,120.0,"United States,Mexico,Australia,Canada",Baz Luhrmann,"William Shakespeare,Craig Pearce,Baz Luhrmann","Leonardo DiCaprio,Claire Danes,John Leguizamo","Drama,Romance",3.0,6.7
+Ronin,1990',1998,122.0,"United Kingdom,United States",John Frankenheimer,"J.D. Zeik,David Mamet","Robert De Niro,Jean Reno,Natascha McElhone","Action,Crime,Thriller",3.5,7.2
 Room,2010',2015,118.0,"Ireland,Canada,United Kingdom,United States",Lenny Abrahamson,Emma Donoghue,"Brie Larson,Jacob Tremblay,Sean Bridgers","Drama,Thriller",3.0,8.1
 Rope,1940',1948,80.0,United States,Alfred Hitchcock,"Hume Cronyn,Patrick Hamilton,Arthur Laurents","James Stewart,John Dall,Farley Granger","Crime,Drama,Mystery",4.5,7.9
 Rosemary's Baby,1960',1968,137.0,United States,Roman Polanski,"Ira Levin,Roman Polanski","Mia Farrow,John Cassavetes,Ruth Gordon","Drama,Horror",5.0,8.0
@@ -1116,6 +1122,7 @@ Shame,2010',2011,101.0,"United Kingdom,Canada,United States",Steve McQueen,"Stev
 Shark Tale,2000',2004,90.0,"United States,France","Bibo Bergeron,Vicky Jenson,Rob Letterman","Michael J. Wilson,Rob Letterman,Scott Aukerman","Will Smith,Robert De Niro,Rene Zellweger","Animation,Adventure,Comedy",2.5,6.0
 Shaun of the Dead,2000',2004,99.0,"United Kingdom,France,United States",Edgar Wright,"Simon Pegg,Edgar Wright","Simon Pegg,Nick Frost,Kate Ashfield","Comedy,Horror",4.5,7.9
 She Wore a Yellow Ribbon,1940',1949,104.0,United States,John Ford,"James Warner Bellah,Frank S. Nugent,Laurence Stallings","John Wayne,Joanne Dru,John Agar",Western,4.0,7.2
+She's Funny That Way,2010',2014,93.0,"Germany,United States",Peter Bogdanovich,"Louise Stratten,Peter Bogdanovich","Imogen Poots,Owen Wilson,Jennifer Aniston","Comedy,Drama",3.5,6.2
 She's Gotta Have It,1980',1986,84.0,United States,Spike Lee,"Spike Lee,Zora Neale Hurston","Tracy Camilla Johns,Tommy Redmond Hicks,John Canada Terrell","Comedy,Romance",3.5,6.8
 Sherlock Holmes,2000',2009,128.0,"United States,Germany",Guy Ritchie,"Michael Robert Johnson,Anthony Peckham,Simon Kinberg","Robert Downey Jr.,Jude Law,Rachel McAdams","Action,Adventure,Mystery",2.5,7.6
 Sherlock Holmes: A Game of Shadows,2010',2011,129.0,United States,Guy Ritchie,"Michele Mulroney,Kieran Mulroney,Arthur Conan Doyle","Robert Downey Jr.,Jude Law,Jared Harris","Action,Adventure,Mystery",2.5,7.4
@@ -1188,7 +1195,7 @@ Spring Breakers,2010',2012,94.0,"United States,France",Harmony Korine,Harmony Ko
 Stage Fright,1950',1950,111.0,United Kingdom,Alfred Hitchcock,"Whitfield Cook,Alma Reville,Selwyn Jepson","Marlene Dietrich,Jane Wyman,Richard Todd","Film-Noir,Mystery,Thriller",4.0,7.0
 Stagecoach,1930',1939,96.0,United States,John Ford,"Ernest Haycox,Dudley Nichols,Ben Hecht","John Wayne,Claire Trevor,Andy Devine","Adventure,Drama,Western",5.0,7.8
 Stalker,1970',1979,162.0,Soviet Union,Andrei Tarkovsky,"Arkadiy Strugatskiy,Boris Strugatskiy,Andrei Tarkovsky","Alisa Freyndlikh,Aleksandr Kaydanovskiy,Anatoliy Solonitsyn","Drama,Sci-Fi",5.0,8.1
-Stand by Me,1980',1986,89.0,United States,Rob Reiner,"Stephen King,Raynold Gideon,Bruce A. Evans","Wil Wheaton,River Phoenix,Corey Feldman","Adventure,Comedy,Drama",3.5,8.1
+Stand by Me,1980',1986,89.0,United States,Rob Reiner,"Stephen King,Raynold Gideon,Bruce A. Evans","Wil Wheaton,River Phoenix,Corey Feldman","Adventure,Comedy,Drama",4.0,8.1
 Star Wars,1970',1977,121.0,United States,George Lucas,George Lucas,"Mark Hamill,Harrison Ford,Carrie Fisher","Action,Adventure,Fantasy",4.5,8.6
 Star Wars: Episode I – The Phantom Menace,1990',1999,136.0,"United States,United Kingdom",George Lucas,George Lucas,"Ewan McGregor,Liam Neeson,Natalie Portman","Action,Adventure,Fantasy",2.0,6.5
 Star Wars: Episode II – Attack of the Clones,2000',2002,142.0,"United States,United Kingdom",George Lucas,"George Lucas,Jonathan Hales","Hayden Christensen,Natalie Portman,Ewan McGregor","Action,Adventure,Fantasy",2.5,6.6
@@ -1460,6 +1467,7 @@ The Matrix Reloaded,2000',2003,138.0,United States,"Lana Wachowski,Lilly Wachows
 The Matrix Revolutions,2000',2003,129.0,"United States,Australia","Lana Wachowski,Lilly Wachowski","Lilly Wachowski,Lana Wachowski","Keanu Reeves,Laurence Fishburne,Carrie-Anne Moss","Action,Sci-Fi",3.0,6.7
 The Mattei Affair,1970',1972,116.0,Italy,Francesco Rosi,"Francesco Rosi,Tonino Guerra,Nerio Minuzzo","Gian Maria Volontè,Luigi Squarzina,Peter Baldwin","Biography,Drama,Mystery",4.5,7.6
 The Maze Runner,2010',2014,113.0,"United States,United Kingdom",Wes Ball,"Noah Oppenheim,Grant Pierce Myers,T.S. Nowlin","Dylan O'Brien,Kaya Scodelario,Will Poulter","Action,Mystery,Sci-Fi",3.0,6.8
+The Meg,2010',2018,113.0,"China,United States,Canada,United Kingdom",Jon Turteltaub,"Dean Georgaris,Jon Hoeber,Erich Hoeber","Jason Statham,Bingbing Li,Rainn Wilson","Action,Adventure,Horror",1.5,5.7
 The Mercenary,1960',1968,110.0,"Italy,Spain,United States",Sergio Corbucci,"Franco Solinas,Giorgio Arlorio,Luciano Vincenzoni","Franco Nero,Tony Musante,Franco Giacobini","Comedy,Drama,Western",3.5,7.1
 The Misfits,1960',1961,125.0,United States,John Huston,Arthur Miller,"Clark Gable,Marilyn Monroe,Montgomery Clift","Drama,Romance,Western",3.5,7.2
 The Mission,1980',1986,125.0,"United Kingdom,France,United States",Roland Joff,Robert Bolt,"Robert De Niro,Jeremy Irons,Ray McAnally","Adventure,Drama,History",3.0,7.4
@@ -1577,8 +1585,8 @@ The Warriors,1970',1979,93.0,United States,Walter Hill,"Sol Yurick,David Shaber,
 The Weather Man,2000',2005,102.0,"United States,Germany",Gore Verbinski,Steve Conrad,"Nicolas Cage,Hope Davis,Nicholas Hoult","Comedy,Drama",2.0,6.6
 The Whale,2020',2022,117.0,United States,Darren Aronofsky,Samuel D. Hunter,"Brendan Fraser,Sadie Sink,Ty Simpkins",Drama,3.5,7.6
 The White Sheik,1950',1952,83.0,Italy,Federico Fellini,"Michelangelo Antonioni,Federico Fellini,Tullio Pinelli","Alberto Sordi,Giulietta Masina,Brunella Bovo","Comedy,Drama,Romance",4.0,7.2
-The Wicker Man,1970',1974,88.0,United Kingdom,Robin Hardy,"Anthony Shaffer,David Pinner","Edward Woodward,Christopher Lee,Diane Cilento","Horror,Mystery,Thriller",4.5,7.5
 The Wicker Man,2000',2006,102.0,"United States,Mexico,Canada,Germany,United Kingdom",Neil LaBute,"Neil LaBute,Anthony Shaffer","Nicolas Cage,Ellen Burstyn,Leelee Sobieski","Horror,Mystery,Thriller",1.5,3.8
+The Wicker Man,1970',1974,88.0,United Kingdom,Robin Hardy,"Anthony Shaffer,David Pinner","Edward Woodward,Christopher Lee,Diane Cilento","Horror,Mystery,Thriller",4.5,7.5
 The Widower,1950',1959,91.0,Italy,Dino Risi,"Rodolfo Sonego,Fabio Carpi,Dino Risi","Alberto Sordi,Franca Valeri,Livio Lorenzon",Comedy,4.5,7.2
 The Wild Bunch,1960',1969,135.0,United States,Sam Peckinpah,"Walon Green,Sam Peckinpah,Roy N. Sickner","William Holden,Ernest Borgnine,Robert Ryan","Action,Adventure,Drama",4.5,7.9
 The Wild Robot,2020',2024,102.0,"United States,Japan",Chris Sanders,"Chris Sanders,Peter Brown","Lupita Nyong'o,Pedro Pascal,Kit Connor","Animation,Adventure,Family",3.5,8.2
@@ -1614,7 +1622,7 @@ Thor: The Dark World,2010',2013,112.0,United States,Alan Taylor,"Christopher L. 
 Three Colours: Blue,1990',1993,98.0,France,Krzysztof Kieslowski,Krzysztof Kieslowski,Juliette Binoche,"Drama,Music",4.0,7.9
 Three Colours: Red,1990',1994,99.0,France,Krzysztof Kieslowski,Krzysztof Kieslowski,Jean-Louis Trintignant,"Crime,Drama,Mystery",4.0,8.1
 Three Colours: White,1990',1994,92.0,France,Krzysztof Kieslowski,Krzysztof Kieslowski,Zbigniew Zamachowski,"Comedy,Drama",4.0,7.6
-Three Days of the Condor,1970',1975,117.0,United States,Sydney Pollack,"James Grady,Lorenzo Semple Jr.,David Rayfiel","Robert Redford,Faye Dunaway,Cliff Robertson","Crime,Mystery,Thriller",4.0,7.4
+Three Days of the Condor,1970',1975,117.0,United States,Sydney Pollack,"James Grady,Lorenzo Semple Jr.,David Rayfiel","Robert Redford,Faye Dunaway,Cliff Robertson","Crime,Mystery,Thriller",4.5,7.4
 Three Men and a Leg,1990',1997,100.0,Italy,"Aldo Baglio,Giacomo Poretti,Giovanni Storti","Aldo Baglio,Giovanni Storti,Giacomo Poretti","Aldo Baglio,Giovanni Storti,Giacomo Poretti",Comedy,3.5,7.7
 Three Thousand Years of Longing,2020',2022,108.0,"Australia,United States",George Miller,"George Miller,Augusta Gore,A.S. Byatt","Tilda Swinton,Idris Elba,Erdil Yasaroglu","Drama,Fantasy,Romance",3.5,6.7
 Thunderball,1960',1965,130.0,United Kingdom,Terence Young,"Richard Maibaum,John Hopkins,Jack Whittingham","Sean Connery,Claudine Auger,Adolfo Celi","Action,Adventure,Thriller",3.0,6.9
@@ -1689,6 +1697,7 @@ Wallace & Gromit: The Curse of the Were-Rabbit,2000',2005,85.0,"United Kingdom,U
 WALL·E,2000',2008,98.0,"United States,Japan",Andrew Stanton,"Andrew Stanton,Pete Docter,Jim Reardon","Ben Burtt,Elissa Knight,Jeff Garlin","Animation,Adventure,Family",4.5,8.4
 War for the Planet of the Apes,2010',2017,140.0,United States,Matt Reeves,"Mark Bomback,Matt Reeves,Rick Jaffa","Andy Serkis,Woody Harrelson,Steve Zahn","Action,Adventure,Drama",4.0,7.4
 War of the Worlds,2000',2005,116.0,"United States,Japan,North Korea",Steven Spielberg,"Josh Friedman,David Koepp,H.G. Wells","Tom Cruise,Dakota Fanning,Tim Robbins","Action,Adventure,Sci-Fi",3.5,6.5
+Warfare,2020',2025,95.0,"United States,United Kingdom","Alex Garland,Ray Mendoza","Ray Mendoza,Alex Garland","D&apos;Pharaoh Woon-A-Tai,Will Poulter,Cosmo Jarvis","Action,Drama,War",3.5,7.1
 Warrior,2010',2011,140.0,United States,Gavin O'Connor,"Gavin O'Connor,Anthony Tambakis,Cliff Dorfman","Tom Hardy,Nick Nolte,Joel Edgerton","Action,Drama,Sport",3.5,8.1
 We All Loved Each Other So Much,1970',1974,124.0,Italy,Ettore Scola,"Agenore Incrocci,Furio Scarpelli,Ettore Scola","Nino Manfredi,Vittorio Gassman,Stefania Sandrelli","Comedy,Drama",5.0,8.0
 We Have a Pope,2010',2011,102.0,"Italy,France",Nanni Moretti,"Nanni Moretti,Francesco Piccolo,Federica Pontremoli","Michel Piccoli,Nanni Moretti,Jerzy Stuhr","Comedy,Drama",3.5,6.7
@@ -1704,6 +1713,7 @@ West Side Story,2020',2021,156.0,"United States,Canada,United Kingdom",Steven Sp
 What a Beautiful Day,2010',2011,97.0,Italy,Gennaro Nunziante,"Gennaro Nunziante,Checco Zalone","Checco Zalone,Nabiha Akkari,Ivano Marescotti",Comedy,3.0,6.3
 What's Eating Gilbert Grape,1990',1993,118.0,United States,Lasse Hallström,Peter Hedges,"Johnny Depp,Leonardo DiCaprio,Juliette Lewis",Drama,2.5,7.7
 Whatever Works,2000',2009,93.0,"United States,France",Woody Allen,Woody Allen,"Evan Rachel Wood,Larry David,Henry Cavill","Comedy,Romance",4.5,7.1
+When Harry Met Sally...,1980',1989,95.0,United States,Rob Reiner,Nora Ephron,"Billy Crystal,Meg Ryan,Carrie Fisher","Comedy,Drama,Romance",3.5,7.7
 Where Am I Going?,2010',2016,117.0,Italy,Gennaro Nunziante,Gennaro Nunziante,Checco Zalone,Comedy,2.0,7.1
 Where the Wild Things Are,2000',2009,101.0,"Germany,United States,Australia",Spike Jonze,"Spike Jonze,Dave Eggers,Maurice Sendak","Max Records,Catherine O'Hara,Forest Whitaker","Adventure,Drama,Family",3.5,6.7
 Who Framed Roger Rabbit,1980',1988,104.0,United States,Robert Zemeckis,"Jeffrey Price,Peter S. Seaman,Gary K. Wolf","Bob Hoskins,Christopher Lloyd,Joanna Cassidy","Animation,Adventure,Comedy",4.5,7.7
